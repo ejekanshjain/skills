@@ -4,7 +4,7 @@ description: Use when the user asks you to use their own browser (Chrome, Brave 
 license: MIT
 metadata:
   author: ejekanshjain
-  version: "1.0.0"
+  version: '1.0.0'
 ---
 
 # Use my browser
@@ -127,13 +127,24 @@ JSON array. Each step has `op` plus a target. Prefer Playwright locator strings:
 
 ```json
 [
-  {"op": "goto", "url": "https://example.com/login"},
-  {"op": "clickIf", "role": "button", "name": "Accept all"},
-  {"op": "fill", "locator": "role=textbox[name='Email']", "text": "user@example.com"},
-  {"op": "fill", "locator": "role=textbox[name='Password']", "text": "secret"},
-  {"op": "click", "locator": "role=button[name='Sign in']"},
-  {"op": "wait", "url": "**/dashboard", "text": "Dashboard"},
-  {"op": "eval", "js": "({ href: location.href, heading: document.querySelector('h1')?.innerText })"}
+  { "op": "goto", "url": "https://example.com/login" },
+  { "op": "clickIf", "role": "button", "name": "Accept all" },
+  {
+    "op": "fill",
+    "locator": "role=textbox[name='Email']",
+    "text": "user@example.com"
+  },
+  {
+    "op": "fill",
+    "locator": "role=textbox[name='Password']",
+    "text": "secret"
+  },
+  { "op": "click", "locator": "role=button[name='Sign in']" },
+  { "op": "wait", "url": "**/dashboard", "text": "Dashboard" },
+  {
+    "op": "eval",
+    "js": "({ href: location.href, heading: document.querySelector('h1')?.innerText })"
+  }
 ]
 ```
 
@@ -151,19 +162,19 @@ node "$SKILL_DIR/scripts/eval.mjs" --stdin
 Runs in the page. Return one serializable value. Wrap object literals: `(() => ({ href: location.href, items: [...] }))()`. When the flow is known, put the whole mutation + read in that one expression:
 
 ```js
-(() => {
+;(() => {
   const set = (selector, value) => {
-    const el = document.querySelector(selector);
-    if (!el) throw new Error(selector);
-    el.focus();
-    el.value = value;
-    el.dispatchEvent(new Event("input", { bubbles: true }));
-    el.dispatchEvent(new Event("change", { bubbles: true }));
-  };
-  set("#email", "user@example.com");
-  set("#password", "secret");
-  document.querySelector("button[type=submit]")?.click();
-  return { href: location.href };
+    const el = document.querySelector(selector)
+    if (!el) throw new Error(selector)
+    el.focus()
+    el.value = value
+    el.dispatchEvent(new Event('input', { bubbles: true }))
+    el.dispatchEvent(new Event('change', { bubbles: true }))
+  }
+  set('#email', 'user@example.com')
+  set('#password', 'secret')
+  document.querySelector('button[type=submit]')?.click()
+  return { href: location.href }
 })()
 ```
 
@@ -178,20 +189,23 @@ node "$SKILL_DIR/scripts/run.mjs" --stdin
 
 ```js
 export default async function ({ page, context, browser }) {
-  await page.goto("https://example.com/login", { waitUntil: "domcontentloaded" });
-  await page.getByRole("button", { name: /accept|agree|got it/i })
+  await page.goto('https://example.com/login', {
+    waitUntil: 'domcontentloaded'
+  })
+  await page
+    .getByRole('button', { name: /accept|agree|got it/i })
     .click({ timeout: 400 })
-    .catch(() => {});
-  await page.getByLabel("Email").fill("user@example.com");
-  await page.getByLabel("Password").fill("secret");
+    .catch(() => {})
+  await page.getByLabel('Email').fill('user@example.com')
+  await page.getByLabel('Password').fill('secret')
   await Promise.all([
-    page.waitForURL("**/dashboard"),
-    page.getByRole("button", { name: "Sign in" }).click(),
-  ]);
+    page.waitForURL('**/dashboard'),
+    page.getByRole('button', { name: 'Sign in' }).click()
+  ])
   return {
     url: page.url(),
-    heading: await page.getByRole("heading").first().innerText(),
-  };
+    heading: await page.getByRole('heading').first().innerText()
+  }
 }
 ```
 

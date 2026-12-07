@@ -10,6 +10,7 @@ bunx skills add anthropics/skills -s docx -s pdf -s pptx -s xlsx -s frontend-des
 bunx skills add vercel-labs/agent-skills -s vercel-composition-patterns -s vercel-react-best-practices -s vercel-react-view-transitions -s web-design-guidelines -g
 bunx skills add vercel/ai -s ai-sdk -g
 bunx skills add vercel/ai-elements -s ai-elements -g
+bunx skills add vercel/chat -s chat-sdk -g
 bunx skills add vercel/streamdown -s streamdown -g
 bunx skills add vercel/workflow -s workflow -s workflow-init -g
 bunx skills add better-auth/skills -g

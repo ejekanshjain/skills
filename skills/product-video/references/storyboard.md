@@ -6,16 +6,16 @@ These are starting points drawn from videos that worked. Break any of them when 
 
 Match the shape to where the video plays and what the viewer should do next.
 
-| Shape | Good for | Typical feel |
-| --- | --- | --- |
-| Guided tour | Homepage, demo page, sales follow-up | Numbered steps through the product's core loop, calm cursor, captions or narration |
-| Launch trailer | Announcements, social posts | Fast cuts, bold type, music-led, 15 to 45 seconds |
-| Feature clip | Changelog, docs, onboarding emails | One task from start to finish, 10 to 30 seconds |
-| Tutorial | Help center, onboarding | Narrated, slower, every click visible, any length the task needs |
-| Problem, then solution | Landing pages, ads | Show the pain first (the messy spreadsheet), then the product fixing it |
-| Before and after | Case studies, impact stories | The same screen or metric, then and now |
-| Hero loop | Behind a headline | Silent, no cursor, slow motion across 4 or 5 screens, seamless |
-| Vertical cut | Stories, reels, shorts | Phone viewport or cropped screens, large text, captions always on |
+| Shape                  | Good for                             | Typical feel                                                                       |
+| ---------------------- | ------------------------------------ | ---------------------------------------------------------------------------------- |
+| Guided tour            | Homepage, demo page, sales follow-up | Numbered steps through the product's core loop, calm cursor, captions or narration |
+| Launch trailer         | Announcements, social posts          | Fast cuts, bold type, music-led, 15 to 45 seconds                                  |
+| Feature clip           | Changelog, docs, onboarding emails   | One task from start to finish, 10 to 30 seconds                                    |
+| Tutorial               | Help center, onboarding              | Narrated, slower, every click visible, any length the task needs                   |
+| Problem, then solution | Landing pages, ads                   | Show the pain first (the messy spreadsheet), then the product fixing it            |
+| Before and after       | Case studies, impact stories         | The same screen or metric, then and now                                            |
+| Hero loop              | Behind a headline                    | Silent, no cursor, slow motion across 4 or 5 screens, seamless                     |
+| Vertical cut           | Stories, reels, shorts               | Phone viewport or cropped screens, large text, captions always on                  |
 
 ## Build the Story
 

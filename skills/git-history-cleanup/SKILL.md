@@ -5,7 +5,7 @@ license: MIT
 compatibility: Requires git and git-filter-repo. Commands are given for Bash/Zsh and Fish.
 metadata:
   author: ejekanshjain
-  version: "1.0.0"
+  version: '1.0.0'
 ---
 
 # Git History Large-File Cleanup

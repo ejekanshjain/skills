@@ -18,9 +18,13 @@ A 75-second 1080p tour comes out at 5 to 8 MB. Serve the files as static assets 
 This is the right default for tours. Nothing downloads until the viewer asks.
 
 ```html
-<video controls playsinline preload="none"
+<video
+  controls
+  playsinline
+  preload="none"
   poster="/video/product-tour-poster.jpg"
-  aria-label="Product tour with a sample workspace">
+  aria-label="Product tour with a sample workspace"
+>
   <source src="/video/product-tour.webm" type="video/webm" />
   <source src="/video/product-tour.mp4" type="video/mp4" />
 </video>
@@ -35,10 +39,21 @@ This is the right default for tours. Nothing downloads until the viewer asks.
 Browsers block autoplay with sound, so narrated videos always wait for play. Add the captions track so people watching muted, or who can't hear, still follow:
 
 ```html
-<video controls playsinline preload="none" poster="/video/product-tour-poster.jpg">
+<video
+  controls
+  playsinline
+  preload="none"
+  poster="/video/product-tour-poster.jpg"
+>
   <source src="/video/product-tour.webm" type="video/webm" />
   <source src="/video/product-tour.mp4" type="video/mp4" />
-  <track kind="captions" src="/video/product-tour.vtt" srclang="en" label="English" default />
+  <track
+    kind="captions"
+    src="/video/product-tour.vtt"
+    srclang="en"
+    label="English"
+    default
+  />
 </video>
 ```
 

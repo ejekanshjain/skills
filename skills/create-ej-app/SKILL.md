@@ -95,7 +95,8 @@ git check-ignore .env
 ```bash
 git branch -m master main
 ```
- If Git is initialized but there is no commit, commit now, but only if `.env` is ignored:
+
+If Git is initialized but there is no commit, commit now, but only if `.env` is ignored:
 
 ```bash
 git add -A

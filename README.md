@@ -2,12 +2,12 @@
 
 Open-source skills for coding agents. They follow the [Agent Skills](https://agentskills.io) format, so they work in Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, Grok, OpenCode and any other agent that reads `SKILL.md` files.
 
-| Skill | Use it when |
-| --- | --- |
-| [product-video](skills/product-video) | You want a demo or promo video of your app, or a voice-over script for one. |
-| [use-my-browser](skills/use-my-browser) | You want the agent to work in your own signed-in browser. |
-| [git-history-cleanup](skills/git-history-cleanup) | Your Git repository is slow to clone because of big files committed long ago. |
-| [create-ej-app](skills/create-ej-app) | You want to start a new web app, SaaS product or API. |
+| Skill                                             | Use it when                                                                                             |
+| ------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| [product-video](skills/product-video)             | You want a demo or promo video of your app, or a voice-over script for one.                             |
+| [use-my-browser](skills/use-my-browser)           | You want the agent to work in your own signed-in browser.                                               |
+| [git-history-cleanup](skills/git-history-cleanup) | Your Git repository is slow to clone because of big files committed long ago.                           |
+| [create-ej-app](skills/create-ej-app)             | You want to start a new web app, SaaS product or API.                                                   |
 | [global-instructions](skills/global-instructions) | You want your personal instructions and favorite skills set up for every coding agent on your computer. |
 
 ## Install
@@ -102,7 +102,7 @@ The agent walks you through removing large files that were deleted long ago but 
 
 Say **set up my global agent instructions**.
 
-The agent writes one personal instructions file for Claude Code, Codex, Gemini CLI and OpenCode: how to report to you, coding preferences, formatting rules and writing rules. It suggests your name from your Git profile or computer and asks you to confirm it. It lets you adjust the About Me section and any rules, and shows the final text before writing. Existing files are backed up first, and you choose to replace, merge or skip each one. Then it offers popular skills for documents, design, React, AI features, auth, payments and email, and installs only the ones you pick.
+The agent writes one personal instructions file for Claude Code, Codex, Gemini CLI and OpenCode: how to report to you, coding preferences, formatting rules and writing rules. It suggests your name from your Git profile or computer and asks you to confirm it. It lets you adjust the About Me section and any rules, and shows the final text before writing. Existing files are backed up first, and you choose to replace, merge or skip each one. Then it offers popular skills for documents, design, React, AI features, chat bots, auth, payments and email, and installs only the ones you pick.
 
 **Use when:**
 

@@ -5,7 +5,7 @@ license: MIT
 compatibility: The toolkit the skill copies into a project needs Node.js 22.18+ or Bun, ffmpeg 5 or later, and Chrome, Chromium, Brave or Edge. Any other tools are up to the agent and the user.
 metadata:
   author: ejekanshjain
-  version: '1.1.0'
+  version: '1.0.0'
 ---
 
 # Product Video

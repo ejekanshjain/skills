@@ -4,7 +4,7 @@ description: Use when the user wants to set up or update their personal global i
 license: MIT
 metadata:
   author: ejekanshjain
-  version: "1.0.0"
+  version: '1.0.0'
 ---
 
 # Global Agent Instructions
@@ -19,12 +19,12 @@ Ask before every write. Never overwrite an existing file without showing the dif
 
 Check which of these exist (read-only). `~` is the home folder; on Windows it is `%USERPROFILE%`.
 
-| Agent | Global instructions file | Folder override |
-| --- | --- | --- |
-| Claude Code | `~/.claude/CLAUDE.md` | `CLAUDE_CONFIG_DIR` |
-| Codex | `~/.codex/AGENTS.md` | `CODEX_HOME` |
-| Gemini CLI | `~/.gemini/GEMINI.md` | none |
-| OpenCode | `~/.config/opencode/AGENTS.md` | `XDG_CONFIG_HOME` |
+| Agent       | Global instructions file       | Folder override     |
+| ----------- | ------------------------------ | ------------------- |
+| Claude Code | `~/.claude/CLAUDE.md`          | `CLAUDE_CONFIG_DIR` |
+| Codex       | `~/.codex/AGENTS.md`           | `CODEX_HOME`        |
+| Gemini CLI  | `~/.gemini/GEMINI.md`          | none                |
+| OpenCode    | `~/.config/opencode/AGENTS.md` | `XDG_CONFIG_HOME`   |
 
 If an override variable is set, use that folder instead. Tell the user which agents look installed (their folder exists) and which files already exist. Ask which agents to set up, recommending every installed one. If they use another agent, ask them for its global instructions path and treat it like the others.
 
@@ -73,19 +73,20 @@ Read each written file back and confirm it contains the confirmed name and no `{
 
 Ask whether the user also wants the skills the template author uses most. They are optional; skip this step if the user declines. Show the list and let them pick groups or single skills:
 
-| Skills | What they help with |
-| --- | --- |
-| `find-skills` | Finding and installing more skills |
-| `docx`, `pdf`, `pptx`, `xlsx` | Reading and creating Word, PDF, PowerPoint and Excel files |
-| `frontend-design` | Distinctive, polished interface design |
-| `skill-creator` | Writing and improving your own skills |
+| Skills                                                                                                                 | What they help with                                                      |
+| ---------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| `find-skills`                                                                                                          | Finding and installing more skills                                       |
+| `docx`, `pdf`, `pptx`, `xlsx`                                                                                          | Reading and creating Word, PDF, PowerPoint and Excel files               |
+| `frontend-design`                                                                                                      | Distinctive, polished interface design                                   |
+| `skill-creator`                                                                                                        | Writing and improving your own skills                                    |
 | `vercel-composition-patterns`, `vercel-react-best-practices`, `vercel-react-view-transitions`, `web-design-guidelines` | React and Next.js patterns, performance, page transitions and UI reviews |
-| `ai-sdk`, `ai-elements`, `streamdown` | Building AI features and chat interfaces |
-| `workflow`, `workflow-init` | Durable background jobs |
-| Better Auth skills | Authentication setup and security |
-| `stripe-best-practices` | Stripe payments and billing |
-| `shadcn` | shadcn/ui components |
-| `react-email` | Email templates |
+| `ai-sdk`, `ai-elements`, `streamdown`                                                                                  | Building AI features and chat interfaces                                 |
+| `chat-sdk`                                                                                                             | Chat bots for Slack, Teams, Discord and other platforms                  |
+| `workflow`, `workflow-init`                                                                                            | Durable background jobs                                                  |
+| Better Auth skills                                                                                                     | Authentication setup and security                                        |
+| `stripe-best-practices`                                                                                                | Stripe payments and billing                                              |
+| `shadcn`                                                                                                               | shadcn/ui components                                                     |
+| `react-email`                                                                                                          | Email templates                                                          |
 
 Installing downloads each skill from GitHub, so confirm before running. Install only what the user picked, with one command per source:
 
@@ -95,6 +96,7 @@ bunx skills add anthropics/skills -s docx -s pdf -s pptx -s xlsx -s frontend-des
 bunx skills add vercel-labs/agent-skills -s vercel-composition-patterns -s vercel-react-best-practices -s vercel-react-view-transitions -s web-design-guidelines -g
 bunx skills add vercel/ai -s ai-sdk -g
 bunx skills add vercel/ai-elements -s ai-elements -g
+bunx skills add vercel/chat -s chat-sdk -g
 bunx skills add vercel/streamdown -s streamdown -g
 bunx skills add vercel/workflow -s workflow -s workflow-init -g
 bunx skills add better-auth/skills -g
